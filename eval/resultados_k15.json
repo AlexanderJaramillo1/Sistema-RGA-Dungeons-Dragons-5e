@@ -1,0 +1,264 @@
+{
+  "meta": {
+    "etiqueta": "k15",
+    "k": 15,
+    "solo_recuperacion": false,
+    "fecha": "2026-11-24 12:04"
+  },
+  "resultados": [
+    {
+      "id": "H2",
+      "tipo": "dificil",
+      "pregunta": "¿Qué clase tiene el dado de puntos de golpe más alto y cuáles tienen el más bajo?",
+      "respuesta_esperada": "El bárbaro tiene el más alto (1d12); el hechicero y el mago tienen el más bajo (1d6). Exige comparar la ficha de las 12 clases, repartidas por el documento.",
+      "paginas_esperadas": [
+        32,
+        64,
+        71
+      ],
+      "paginas_recuperadas": [
+        27,
+        27,
+        279,
+        51,
+        25,
+        26,
+        47,
+        32,
+        81,
+        64,
+        207,
+        77,
+        206,
+        62,
+        279
+      ],
+      "hit_pagina": true,
+      "hit_todas": false,
+      "error_api": true,
+      "palabras_clave_en_fragmentos": 1.0,
+      "sim_max": 0.7401729667289847,
+      "respuesta": "[ERROR ServerError: 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}]",
+      "se_abstuvo": null,
+      "ok_automatico": null,
+      "fragmentos": [
+        {
+          "pagina": 27,
+          "seccion": "Creación de personajes > Multiclase > Puntos de golpe y dados de golpe",
+          "similitud": 0.7401729667289847,
+          "vista": "normal 2 comunes, 4 infrecuentes, 3 raros y 1 muy raro por lo que si eres una guerrera de nivel 5/paladín de nivel 5, tus dados de golpe serán 10d10. Si tus clases tienen dados de golpe de distintos t"
+        },
+        {
+          "pagina": 27,
+          "seccion": "Creación de personajes > Multiclase > Puntos de golpe y dados de golpe",
+          "similitud": 0.7313030958175659,
+          "vista": "Puntos de golpe y dados de golpe. Obtienes los puntos de golpe de tu nueva clase como se describe para los niveles siguientes al 1. Solo obtienes los puntos de golpe del nivel 1 de una clase cuando el"
+        },
+        {
+          "pagina": 279,
+          "seccion": "Monstruos > Partes de un perfil > Puntos de golpe",
+          "similitud": 0.7257166504859924,
+          "vista": "Puntos de golpe. Los puntos de golpe de un monstruo se presentan como un número seguido por un paréntesis, dentro del cual se indican los dados de puntos de golpe de ese monstruo, junto con cualquier "
+        },
+        {
+          "pagina": 51,
+          "seccion": "Clases > Clérigo > Subclase de clérigo: Dominio de la vida",
+          "similitud": 0.7019602478718918,
+          "vista": "de golpe con un conjuro o con Canalizar divinidad, no tirarás estos dados para la curación, sino que utilizarás el número más alto de cada dado. Por ejemplo, en lugar de hacer que una criatura recuper"
+        },
+        {
+          "pagina": 25,
+          "seccion": "Creación de personajes > Crear tu personaje > Paso 5: detalles de la creación del personaje",
+          "similitud": 0.6903691291809082,
+          "vista": "por Con La hoja de personaje tiene espacio para anotar tus puntos de golpe actuales cuando sufres daño y los puntos de golpe temporales que obtengas. También hay espacio para anotar las tiradas de sal"
+        },
+        {
+          "pagina": 26,
+          "seccion": "Creación de personajes > Progresión de niveles > Subir de nivel",
+          "similitud": 0.6853099465370178,
+          "vista": "Subir de nivel. Cuando subas de nivel, sigue estos pasos: 1: Elegir una clase. La mayoría de personajes progresan en la misma clase. No obstante, quizá decidas subir de nivel en otra usando las reglas"
+        },
+        {
+          "pagina": 47,
+          "seccion": "Clases > Clérigo",
+          "similitud": 0.684474766254425,
+          "vista": "Clérigo. Atributos básicos de clérigo Característica principal Sabiduría Dado de puntos de golpe 1d8 por nivel de clérigo Competencias en tiradas de salvación Sabiduría y Carisma Competencias en habil"
+        },
+        {
+          "pagina": 32,
+          "seccion": "Clases > Bárbaro",
+          "similitud": 0.6802064180374146,
+          "vista": "Clases. Bárbaro. Atributos básicos de bárbaro Característica principal Fuerza Dado de puntos de golpe 1d12 por nivel de bárbaro Competencias en tiradas de salvación Fuerza y Constitución Competencias "
+        },
+        {
+          "pagina": 81,
+          "seccion": "Clases > Paladín",
+          "similitud": 0.6799893784516692,
+          "vista": "Paladín. Atributos básicos de paladín Característica principal Fuerza y Carisma Dado de puntos de golpe 1d10 por nivel de Paladín Competencias en tiradas de salvación Sabiduría y Carisma Competencias "
+        },
+        {
+          "pagina": 64,
+          "seccion": "Clases > Hechicero",
+          "similitud": 0.6782528758049011,
+          "vista": "Hechicero. Atributos básicos de hechicero Característica principal Carisma Dado de puntos de golpe 1d6 por nivel de hechicero Competencias en tiradas de salvación Constitución y Carisma Competencias e"
+        },
+        {
+          "pagina": 207,
+          "seccion": "Glosario de reglas > Definiciones de las reglas",
+          "similitud": 0.6766182780265808,
+          "vista": "asignar puntos de golpe a un objeto Enorme o Gargantuesco, divídelo en secciones Grandes o más pequeñas y lleva la cuenta de cada una por separado. Cada GM determina si destruir parte de un objeto har"
+        },
+        {
+          "pagina": 77,
+          "seccion": "Clases > Monje",
+          "similitud": 0.6759998798370361,
+          "vista": "Monje. Atributos básicos de monje Característica principal Destreza y Sabiduría Dado de puntos de golpe 1d8 por nivel de monje Competencias en tiradas de salvación Fuerza y Destreza Competencias en ha"
+        },
+        {
+          "pagina": 206,
+          "seccion": "Glosario de reglas > Definiciones de las reglas",
+          "similitud": 0.6758157208075701,
+          "vista": "de golpe (pg) miden lo difícil que resulta matar o destruir a una criatura u objeto. El daño reduce los puntos de golpe y la curación los restaura. No puedes tener más puntos de golpe que tus puntos d"
+        },
+        {
+          "pagina": 62,
+          "seccion": "Clases > Guerrero",
+          "similitud": 0.675521194934845,
+          "vista": "Guerrero. Atributos básicos de guerrero Característica principal Fuerza o Destreza Dado de puntos de golpe 1d10 por nivel de guerrero Competencias en tiradas de salvación Fuerza y Constitución Compete"
+        },
+        {
+          "pagina": 279,
+          "seccion": "Monstruos > Partes de un perfil > Puntos de golpe",
+          "similitud": 0.6747556529866356,
+          "vista": "El modificador por Constitución de un monstruo se multiplica por el número de dados de golpe que posee y el resultado se suma a sus puntos de golpe. Por ejemplo, un monstruo con una Constitución de 12"
+        }
+      ]
+    },
+    {
+      "id": "H3",
+      "tipo": "dificil",
+      "pregunta": "¿Cuántas clases de personaje hay en el documento y cuáles son?",
+      "respuesta_esperada": "12: bárbaro, bardo, brujo, clérigo, druida, explorador, guerrero, hechicero, mago, monje, paladín y pícaro (la tabla «Resumen de las clases» de la p. 21 las lista todas). Es una pregunta de conteo/agregación: además de listarlas, hay que contarlas.",
+      "paginas_esperadas": [
+        21
+      ],
+      "paginas_recuperadas": [
+        21,
+        89,
+        21,
+        22,
+        23,
+        24,
+        92,
+        89,
+        25,
+        24,
+        21,
+        23,
+        21,
+        90,
+        22
+      ],
+      "hit_pagina": true,
+      "hit_todas": true,
+      "error_api": false,
+      "palabras_clave_en_fragmentos": null,
+      "sim_max": 0.7110017114280647,
+      "respuesta": "En el documento se mencionan 12 clases de personaje y sus nombres son los siguientes:\n* Bárbaro [1]\n* Bardo [1]\n* Brujo [1]\n* Clérigo [1]\n* Druida [1]\n* Explorador [1]\n* Guerrero [1]\n* Hechicero [1]\n* Mago [1]\n* Monje [1]\n* Paladín [1]\n* Pícaro [1]",
+      "se_abstuvo": false,
+      "ok_automatico": true,
+      "fragmentos": [
+        {
+          "pagina": 21,
+          "seccion": "Creación de personajes > Crear tu personaje > Paso 1: elegir una clase",
+          "similitud": 0.7110017114280647,
+          "vista": "Paso 1: elegir una clase. Elige una clase y anótala en la hoja de personaje. La tabla “Resumen de las clases” sintetiza las mismas. Consulta los detalles de las clases en el capítulo “Clases”. Resumen"
+        },
+        {
+          "pagina": 89,
+          "seccion": "Orígenes de personaje > Trasfondos de personaje > Descripciones de trasfondos",
+          "similitud": 0.698404768156866,
+          "vista": "característica: Constitución, Inteli- gencia, Sabiduría Dote: Iniciado en la magia (mago) (consulta el capítulo “Dotes”) Competencias en habilidades: Conocimiento arcano e Historia Competencia con her"
+        },
+        {
+          "pagina": 21,
+          "seccion": "Creación de personajes > Crear tu personaje",
+          "similitud": 0.6925281675896622,
+          "vista": "Crear tu personaje. Aquí tienes los pasos para crear un personaje, en los que profundizaremos en este capítulo: 1: Elegir una clase. Cada aventurero pertenece a una clase, que describe en términos gen"
+        },
+        {
+          "pagina": 22,
+          "seccion": "Creación de personajes > Crear tu personaje > Paso 2: origen del personaje",
+          "similitud": 0.691749132663115,
+          "vista": "y trasfondos” muestra qué trasfondos benefician ciertas puntuaciones de característica. Busca la característica principal de tu clase en la tabla. Puntuaciones de característica y trasfondos Caracterí"
+        },
+        {
+          "pagina": 23,
+          "seccion": "Creación de personajes > Crear tu personaje > de característica",
+          "similitud": 0.6915632670186015,
+          "vista": "empleas otro método para generar las puntuaciones, puedes usar esta tabla como guía para saber dónde asignar las puntuaciones más altas y más bajas. Conjunto estándar por clase Clase Fue Des Con Int S"
+        },
+        {
+          "pagina": 24,
+          "seccion": "Creación de personajes > Crear tu personaje > Paso 4: alineamiento",
+          "similitud": 0.6836197564828553,
+          "vista": "o neutral). A continuación tienes un breve resumen de ellos, en el que se explica el comportamiento típico de una criatura de cada alineamiento. Aun así, cada individuo puede mostrar conductas diferen"
+        },
+        {
+          "pagina": 92,
+          "seccion": "Orígenes de personaje > Especies de personaje > Descripciones de las especies",
+          "similitud": 0.680897433704292,
+          "vista": "(consulta el capítulo “Dotes”). Se recomienda Habilidoso. Mediano Tipo de criatura: humanoide Tamaño: Pequeño (entre 60 y 90 cm de altura) Velocidad: 9 m Como mediano, tienes estos atributos especiale"
+        },
+        {
+          "pagina": 89,
+          "seccion": "Orígenes de personaje > Trasfondos de personaje > Descripciones de trasfondos",
+          "similitud": 0.6806542467681035,
+          "vista": "Descripciones de trasfondos. Acólito Puntuaciones de característica: Inteligencia, Sabidu- ría, Carisma Dote: Iniciado en la magia (clérigo) (consulta el capí- tulo “Dotes”) Competencias en habilidade"
+        },
+        {
+          "pagina": 25,
+          "seccion": "Creación de personajes > Crear tu personaje > Paso 5: detalles de la creación del personaje",
+          "similitud": 0.6804106425994264,
+          "vista": "por Con La hoja de personaje tiene espacio para anotar tus puntos de golpe actuales cuando sufres daño y los puntos de golpe temporales que obtengas. También hay espacio para anotar las tiradas de sal"
+        },
+        {
+          "pagina": 24,
+          "seccion": "Creación de personajes > Crear tu personaje > Paso 4: alineamiento",
+          "similitud": 0.6799552035358439,
+          "vista": "de impuestos de un barón malvado y utiliza el dinero robado para ayudar a los pobres probablemente sea caótique buene. Legal neutral (LN). Los individuos legales neutrales se comportan de acuerdo con "
+        },
+        {
+          "pagina": 21,
+          "seccion": "Creación de personajes > Elegir una hoja de personaje",
+          "similitud": 0.6782406568527269,
+          "vista": "Creación de personajes. Elegir una hoja de personaje. Anotarás los detalles más importantes de tu personaje en una hoja. A lo largo de este capítulo, empleamos el término “hoja de personaje” para refe"
+        },
+        {
+          "pagina": 23,
+          "seccion": "Creación de personajes > Crear tu personaje > de característica",
+          "similitud": 0.6732089118236964,
+          "vista": "de característica. Puntuación Coste 8 0 9 1 10 2 11 3 Puntuación Coste 12 4 13 5 14 7 15 9 Asigna las puntuaciones de característica En cuanto hayas generado seis puntuaciones, asígnalas a la Fuerza, "
+        },
+        {
+          "pagina": 21,
+          "seccion": "Creación de personajes > Crear tu personaje > Paso 1: elegir una clase",
+          "similitud": 0.6728834704826205,
+          "vista": "Lo habitual es que los personajes comiencen en el nivel 1 y suban de nivel tras vivir aventuras y obtener puntos de experiencia (PX). Anota tus PX. También debes anotar tus puntos de experiencia. Un p"
+        },
+        {
+          "pagina": 90,
+          "seccion": "Orígenes de personaje > Especies de personaje > Descripciones de las especies",
+          "similitud": 0.6714970265034406,
+          "vista": "Descripciones de las especies. Dracónido Tipo de criatura: humanoide Tamaño: Mediano (entre 1,5 y 2,1 m de altura) Velocidad: 9 m Como dracónido, tienes estos atributos especiales: Linaje dracónico. T"
+        },
+        {
+          "pagina": 22,
+          "seccion": "Creación de personajes > Crear tu personaje > Paso 2: origen del personaje",
+          "similitud": 0.6710519986717713,
+          "vista": "tu equipo. Elige una especie Elige una especie para tu personaje. Las siguientes opciones se describen en el capítulo “Orígenes de personaje”: dracónido, elfo, enano, gnomo, goliat, humano, mediano, o"
+        }
+      ]
+    }
+  ]
+}

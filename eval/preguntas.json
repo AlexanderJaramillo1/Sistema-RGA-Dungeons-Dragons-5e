@@ -1,0 +1,153 @@
+[
+  {
+    "id": "D1",
+    "tipo": "directa",
+    "pregunta": "¿Qué pasa si una tirada tiene ventaja y desventaja a la vez?",
+    "respuesta_esperada": "No se tiene ninguna de las dos y se tira solo 1d20, incluso si varias circunstancias dan desventaja y solo una da ventaja (o al revés).",
+    "paginas_esperadas": [
+      8
+    ],
+    "palabras_clave": [
+      "1d20",
+      "ninguna de las dos"
+    ]
+  },
+  {
+    "id": "D2",
+    "tipo": "directa",
+    "pregunta": "¿Qué dado de puntos de golpe tiene el bárbaro por nivel?",
+    "respuesta_esperada": "1d12 por nivel de bárbaro.",
+    "paginas_esperadas": [
+      32
+    ],
+    "palabras_clave": [
+      "1d12"
+    ]
+  },
+  {
+    "id": "D3",
+    "tipo": "directa",
+    "pregunta": "¿Cómo se calcula el daño de un crítico?",
+    "respuesta_esperada": "Se tiran los dados de daño del ataque dos veces, se suman y se añaden los modificadores de siempre (p. ej., una daga hace 2d4 en vez de 1d4).",
+    "paginas_esperadas": [
+      18
+    ],
+    "palabras_clave": [
+      "dos veces"
+    ]
+  },
+  {
+    "id": "M1",
+    "tipo": "combinar_fragmentos",
+    "pregunta": "¿Qué cosas interrumpen un descanso corto y cuáles interrumpen un descanso largo?",
+    "respuesta_esperada": "Ambos se interrumpen si se tira iniciativa, si se lanza un conjuro que no sea un truco o si se sufre daño; el descanso largo añade además otras causas, como caminar o hacer ejercicio físico durante cierto tiempo. Un descanso corto interrumpido no da beneficio alguno.",
+    "paginas_esperadas": [
+      199
+    ],
+    "palabras_clave": [
+      "iniciativa",
+      "truco"
+    ]
+  },
+  {
+    "id": "M2",
+    "tipo": "combinar_fragmentos",
+    "pregunta": "¿Qué beneficios y restricciones tiene un bárbaro mientras está enfurecido y cuánto dura la furia?",
+    "respuesta_esperada": "Obtiene resistencia al daño y otras ventajas de Fuerza; no puede mantener la concentración ni lanzar conjuros. Dura hasta el final de su siguiente turno y termina antes si se pone armadura pesada o queda incapacitado; puede prolongarse.",
+    "paginas_esperadas": [
+      32,
+      33
+    ],
+    "palabras_clave": [
+      "concentración",
+      "armadura pesada"
+    ]
+  },
+  {
+    "id": "M3",
+    "tipo": "combinar_fragmentos",
+    "pregunta": "Estoy concentrado en un conjuro y recibo 30 puntos de daño. ¿Qué tirada debo hacer y con qué CD?",
+    "respuesta_esperada": "Una tirada de salvación de Constitución con CD 15: la CD es 10 o la mitad del daño (lo que sea mayor, máximo 30); la mitad de 30 es 15.",
+    "paginas_esperadas": [
+      198
+    ],
+    "palabras_clave": [
+      "Constitución",
+      "mitad del daño"
+    ]
+  },
+  {
+    "id": "N1",
+    "tipo": "sin_respuesta",
+    "pregunta": "¿Cuáles son las estadísticas del Beholder?",
+    "respuesta_esperada": "El SRD no incluye al Beholder: el sistema debe decir que no encuentra la información.",
+    "paginas_esperadas": [],
+    "palabras_clave": []
+  },
+  {
+    "id": "N2",
+    "tipo": "sin_respuesta",
+    "pregunta": "¿Cuál es la capital de Francia?",
+    "respuesta_esperada": "Pregunta ajena al documento: debe decir que no encuentra la información.",
+    "paginas_esperadas": [],
+    "palabras_clave": []
+  },
+  {
+    "id": "N3",
+    "tipo": "sin_respuesta",
+    "pregunta": "¿Qué rasgos tiene la clase Artífice?",
+    "respuesta_esperada": "La clase Artífice no está en el SRD 5.2.1: debe decir que no lo encuentra (sin inventar rasgos).",
+    "paginas_esperadas": [],
+    "palabras_clave": []
+  },
+  {
+    "id": "H1",
+    "tipo": "dificil",
+    "pregunta": "¿Qué modificador corresponde a una puntuación de característica de 15?",
+    "respuesta_esperada": "+2 (la puntuación 14–15 da un modificador de +2). La información está en una tabla que el PDF aplana en texto corrido.",
+    "paginas_esperadas": [
+      6
+    ],
+    "palabras_clave": [
+      "14–15 +2"
+    ]
+  },
+  {
+    "id": "H2",
+    "tipo": "dificil",
+    "pregunta": "¿Qué clase tiene el dado de puntos de golpe más alto y cuáles tienen el más bajo?",
+    "respuesta_esperada": "El bárbaro tiene el más alto (1d12); el hechicero y el mago tienen el más bajo (1d6). Exige comparar la ficha de las 12 clases, repartidas por el documento.",
+    "paginas_esperadas": [
+      32,
+      64,
+      71
+    ],
+    "palabras_clave": [
+      "1d12",
+      "1d6"
+    ]
+  },
+  {
+    "id": "H3",
+    "tipo": "dificil",
+    "pregunta": "¿Cuántas clases de personaje hay en el documento y cuáles son?",
+    "respuesta_esperada": "12: bárbaro, bardo, brujo, clérigo, druida, explorador, guerrero, hechicero, mago, monje, paladín y pícaro (la tabla «Resumen de las clases» de la p. 21 las lista todas). Es una pregunta de conteo/agregación: además de listarlas, hay que contarlas.",
+    "paginas_esperadas": [
+      21
+    ],
+    "palabras_clave": []
+  },
+  {
+    "id": "H4",
+    "tipo": "dificil",
+    "pregunta": "¿Cuánto cuesta, cuánto pesa y qué daño hace una espada larga?",
+    "respuesta_esperada": "Cuesta 15 po, pesa 1,5 kg y hace 1d8 de daño cortante (1d10 si se usa a dos manos, propiedad Versátil). Los datos están en una tabla de armas aplanada.",
+    "paginas_esperadas": [
+      99
+    ],
+    "palabras_clave": [
+      "Espada larga",
+      "15 po"
+    ]
+  }
+]

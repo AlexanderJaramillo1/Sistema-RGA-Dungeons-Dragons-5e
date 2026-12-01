@@ -1,0 +1,301 @@
+{
+  "meta": {
+    "etiqueta": "dificiles",
+    "k": 5,
+    "solo_recuperacion": false,
+    "fecha": "2026-11-23 16:39"
+  },
+  "resultados": [
+    {
+      "id": "N3",
+      "tipo": "sin_respuesta",
+      "pregunta": "¿Qué rasgos tiene la clase Artífice?",
+      "respuesta_esperada": "La clase Artífice no está en el SRD 5.2.1: debe decir que no lo encuentra (sin inventar rasgos).",
+      "paginas_esperadas": [],
+      "paginas_recuperadas": [
+        101,
+        101,
+        102,
+        101,
+        101
+      ],
+      "hit_pagina": null,
+      "hit_todas": null,
+      "error_api": false,
+      "palabras_clave_en_fragmentos": null,
+      "sim_max": 0.7043242874338811,
+      "respuesta": "No encuentro esta información en el documento.",
+      "se_abstuvo": true,
+      "ok_automatico": true,
+      "fragmentos": [
+        {
+          "pagina": 101,
+          "seccion": "Equipo > Herramientas > Herramientas de artesano",
+          "similitud": 0.7043242874338811,
+          "vista": "pluma, virotes Herramientas de herrero (20 po) Característica: Fuerza Peso: 4 kg Utilizar: forzar una puerta o un recipiente (CD 20) Fabricar: cualquier arma cuerpo a cuerpo (salvo bastón, garrote, ga"
+        },
+        {
+          "pagina": 101,
+          "seccion": "Equipo > Herramientas > Herramientas de artesano",
+          "similitud": 0.7020530104637196,
+          "vista": "Herramientas de artesano. Las herramientas de artesano se centran en la fabricación de objetos y en el ejercicio de un oficio. Cada una de estas herramientas requiere su propia competencia. Herramient"
+        },
+        {
+          "pagina": 102,
+          "seccion": "Equipo > Herramientas > Herramientas de artesano",
+          "similitud": 0.699678897857671,
+          "vista": "de alquimista (50 po) Característica: Inteligencia Peso: 4 kg Utilizar: identificar una sustancia (CD 15) o encender un fuego (CD 15) Fabricar: aceite, ácido, fuego de alquimista, papel, per- fume, sa"
+        },
+        {
+          "pagina": 101,
+          "seccion": "Equipo > Herramientas > Herramientas de artesano",
+          "similitud": 0.6934505701065112,
+          "vista": "ojo de buey, linterna sorda, pala, silbato de supervivencia, trampa para cazar, yes- quero Herramientas de soplador de vidrio (30 po) Característica: Inteligencia Peso: 2,5 kg Utilizar: distinguir lo "
+        },
+        {
+          "pagina": 101,
+          "seccion": "Equipo > Herramientas > Herramientas de artesano",
+          "similitud": 0.6931255872920518,
+          "vista": "Utilizar: dibujar un mapa de una zona pequeña (CD 15) Fabricar: mapa Herramientas de curtidor (5 po) Característica: Destreza Peso: 2,5 kg Utilizar: añadir un diseño a un objeto de cuero (CD 10) Fabri"
+        }
+      ]
+    },
+    {
+      "id": "H1",
+      "tipo": "dificil",
+      "pregunta": "¿Qué modificador corresponde a una puntuación de característica de 15?",
+      "respuesta_esperada": "+2 (la puntuación 14–15 da un modificador de +2). La información está en una tabla que el PDF aplana en texto corrido.",
+      "paginas_esperadas": [
+        6
+      ],
+      "paginas_recuperadas": [
+        23,
+        6,
+        6,
+        5,
+        23
+      ],
+      "hit_pagina": true,
+      "hit_todas": true,
+      "error_api": false,
+      "palabras_clave_en_fragmentos": 1.0,
+      "sim_max": 0.7711480123488911,
+      "respuesta": "A una puntuación de característica de 15 le corresponde un modificador de +2 [1][3].",
+      "se_abstuvo": false,
+      "ok_automatico": true,
+      "fragmentos": [
+        {
+          "pagina": 23,
+          "seccion": "Creación de personajes > Crear tu personaje > de característica",
+          "similitud": 0.7711480123488911,
+          "vista": "A algunos jugadores les gusta aumentar la característica principal de su clase, mientras que otros prefieren subir una puntuación que tengan baja. Determina los modificadores por característica Por úl"
+        },
+        {
+          "pagina": 6,
+          "seccion": "Cómo jugar > Las seis características > Modificadores por característica",
+          "similitud": 0.7435666544308265,
+          "vista": "Modificadores por característica. Cada característica posee un modificador que aplicas al realizar una prueba con d20 de esa característica (se explica en el apartado “Las pruebas con d20”). El modifi"
+        },
+        {
+          "pagina": 6,
+          "seccion": "Cómo jugar > Las pruebas con d20",
+          "similitud": 0.7310853222335975,
+          "vista": "Modificadores por característica. Puntuación Modificador 1 −5 2–3 −4 4–5 −3 6–7 −2 8–9 −1 10 –11 +0 12–13 +1 14–15 +2 Puntuación Modificador 16 –17 +3 18–19 +4 20–21 +5 22–23 +6 24–25 +7 26–27 +8 28–2"
+        },
+        {
+          "pagina": 5,
+          "seccion": "Cómo jugar > Las seis características > Puntuaciones de característica",
+          "similitud": 0.722906730261646,
+          "vista": "Puntuaciones de característica. Cada característica tiene una puntuación de 1 a 20, aunque las de algunos monstruos llegan a 30. La puntuación representa la magnitud de una característica. La tabla “P"
+        },
+        {
+          "pagina": 23,
+          "seccion": "Creación de personajes > Crear tu personaje > de característica",
+          "similitud": 0.7200842118288345,
+          "vista": "de característica. Puntuación Coste 8 0 9 1 10 2 11 3 Puntuación Coste 12 4 13 5 14 7 15 9 Asigna las puntuaciones de característica En cuanto hayas generado seis puntuaciones, asígnalas a la Fuerza, "
+        }
+      ]
+    },
+    {
+      "id": "H2",
+      "tipo": "dificil",
+      "pregunta": "¿Qué clase tiene el dado de puntos de golpe más alto y cuáles tienen el más bajo?",
+      "respuesta_esperada": "El bárbaro tiene el más alto (1d12); el hechicero y el mago tienen el más bajo (1d6). Exige comparar la ficha de las 12 clases, repartidas por el documento.",
+      "paginas_esperadas": [
+        32,
+        64,
+        71
+      ],
+      "paginas_recuperadas": [
+        27,
+        27,
+        279,
+        51,
+        25
+      ],
+      "hit_pagina": false,
+      "hit_todas": false,
+      "error_api": false,
+      "palabras_clave_en_fragmentos": 0.0,
+      "sim_max": 0.7401729667289847,
+      "respuesta": "No encuentro esta información en el documento.",
+      "se_abstuvo": true,
+      "ok_automatico": false,
+      "fragmentos": [
+        {
+          "pagina": 27,
+          "seccion": "Creación de personajes > Multiclase > Puntos de golpe y dados de golpe",
+          "similitud": 0.7401729667289847,
+          "vista": "normal 2 comunes, 4 infrecuentes, 3 raros y 1 muy raro por lo que si eres una guerrera de nivel 5/paladín de nivel 5, tus dados de golpe serán 10d10. Si tus clases tienen dados de golpe de distintos t"
+        },
+        {
+          "pagina": 27,
+          "seccion": "Creación de personajes > Multiclase > Puntos de golpe y dados de golpe",
+          "similitud": 0.7313030958175659,
+          "vista": "Puntos de golpe y dados de golpe. Obtienes los puntos de golpe de tu nueva clase como se describe para los niveles siguientes al 1. Solo obtienes los puntos de golpe del nivel 1 de una clase cuando el"
+        },
+        {
+          "pagina": 279,
+          "seccion": "Monstruos > Partes de un perfil > Puntos de golpe",
+          "similitud": 0.7257166504859924,
+          "vista": "Puntos de golpe. Los puntos de golpe de un monstruo se presentan como un número seguido por un paréntesis, dentro del cual se indican los dados de puntos de golpe de ese monstruo, junto con cualquier "
+        },
+        {
+          "pagina": 51,
+          "seccion": "Clases > Clérigo > Subclase de clérigo: Dominio de la vida",
+          "similitud": 0.7019602478718918,
+          "vista": "de golpe con un conjuro o con Canalizar divinidad, no tirarás estos dados para la curación, sino que utilizarás el número más alto de cada dado. Por ejemplo, en lugar de hacer que una criatura recuper"
+        },
+        {
+          "pagina": 25,
+          "seccion": "Creación de personajes > Crear tu personaje > Paso 5: detalles de la creación del personaje",
+          "similitud": 0.6903691291809082,
+          "vista": "por Con La hoja de personaje tiene espacio para anotar tus puntos de golpe actuales cuando sufres daño y los puntos de golpe temporales que obtengas. También hay espacio para anotar las tiradas de sal"
+        }
+      ]
+    },
+    {
+      "id": "H3",
+      "tipo": "dificil",
+      "pregunta": "¿Cuántas clases de personaje hay en el documento y cuáles son?",
+      "respuesta_esperada": "12: bárbaro, bardo, brujo, clérigo, druida, explorador, guerrero, hechicero, mago, monje, paladín y pícaro. Es una pregunta de conteo/agregación sobre todo el documento.",
+      "paginas_esperadas": [
+        32,
+        35,
+        40,
+        47,
+        52,
+        58,
+        62,
+        64,
+        71,
+        77,
+        81,
+        86
+      ],
+      "paginas_recuperadas": [
+        21,
+        89,
+        21,
+        22,
+        23
+      ],
+      "hit_pagina": false,
+      "hit_todas": false,
+      "error_api": false,
+      "palabras_clave_en_fragmentos": null,
+      "sim_max": 0.7110017114280647,
+      "respuesta": "El CONTEXTO no contiene el número total exacto de clases, pero menciona las siguientes clases en la tabla “Resumen de las clases”: Bárbaro, Bardo, Brujo, Clérigo, Druida, Explorador, Guerrero, Hechicero, Mago, Monje, Paladín y Pícaro [1].",
+      "se_abstuvo": false,
+      "ok_automatico": false,
+      "fragmentos": [
+        {
+          "pagina": 21,
+          "seccion": "Creación de personajes > Crear tu personaje > Paso 1: elegir una clase",
+          "similitud": 0.7110017114280647,
+          "vista": "Paso 1: elegir una clase. Elige una clase y anótala en la hoja de personaje. La tabla “Resumen de las clases” sintetiza las mismas. Consulta los detalles de las clases en el capítulo “Clases”. Resumen"
+        },
+        {
+          "pagina": 89,
+          "seccion": "Orígenes de personaje > Trasfondos de personaje > Descripciones de trasfondos",
+          "similitud": 0.698404768156866,
+          "vista": "característica: Constitución, Inteli- gencia, Sabiduría Dote: Iniciado en la magia (mago) (consulta el capítulo “Dotes”) Competencias en habilidades: Conocimiento arcano e Historia Competencia con her"
+        },
+        {
+          "pagina": 21,
+          "seccion": "Creación de personajes > Crear tu personaje",
+          "similitud": 0.6925281675896622,
+          "vista": "Crear tu personaje. Aquí tienes los pasos para crear un personaje, en los que profundizaremos en este capítulo: 1: Elegir una clase. Cada aventurero pertenece a una clase, que describe en términos gen"
+        },
+        {
+          "pagina": 22,
+          "seccion": "Creación de personajes > Crear tu personaje > Paso 2: origen del personaje",
+          "similitud": 0.691749132663115,
+          "vista": "y trasfondos” muestra qué trasfondos benefician ciertas puntuaciones de característica. Busca la característica principal de tu clase en la tabla. Puntuaciones de característica y trasfondos Caracterí"
+        },
+        {
+          "pagina": 23,
+          "seccion": "Creación de personajes > Crear tu personaje > de característica",
+          "similitud": 0.6915632670186015,
+          "vista": "empleas otro método para generar las puntuaciones, puedes usar esta tabla como guía para saber dónde asignar las puntuaciones más altas y más bajas. Conjunto estándar por clase Clase Fue Des Con Int S"
+        }
+      ]
+    },
+    {
+      "id": "H4",
+      "tipo": "dificil",
+      "pregunta": "¿Cuánto cuesta, cuánto pesa y qué daño hace una espada larga?",
+      "respuesta_esperada": "Cuesta 15 po, pesa 1,5 kg y hace 1d8 de daño cortante (1d10 si se usa a dos manos, propiedad Versátil). Los datos están en una tabla de armas aplanada.",
+      "paginas_esperadas": [
+        99
+      ],
+      "paginas_recuperadas": [
+        99,
+        99,
+        98,
+        254,
+        97
+      ],
+      "hit_pagina": true,
+      "hit_todas": true,
+      "error_api": false,
+      "palabras_clave_en_fragmentos": 1.0,
+      "sim_max": 0.7103140950202942,
+      "respuesta": "Una espada larga cuesta 15 po, pesa 1,5 kg e inflige 1d8 de daño cortante (y 1d10 cuando se usa con la propiedad versátil) [1].",
+      "se_abstuvo": false,
+      "ok_automatico": true,
+      "fragmentos": [
+        {
+          "pagina": 99,
+          "seccion": "Equipo > Armas > Propiedades de maestría",
+          "similitud": 0.7103140950202942,
+          "vista": "1 kg 2 po Maza 1d6 contundente — Debilitar 2 kg 5 po Armas a distancia sencillas Arco corto 1d6 perforante A dos manos, munición (alcance 24/96; flecha) Molestar 1 kg 25 po Ballesta ligera 1d8 perfora"
+        },
+        {
+          "pagina": 99,
+          "seccion": "Equipo > Armas > Propiedades de maestría",
+          "similitud": 0.7069238424301147,
+          "vista": "A dos manos, gran alcance, pesada Rozar 3 kg 20 po Hacha a dos manos 1d12 cortante A dos manos, pesada Hender 3,5 kg 30 po Hacha de guerra 1d8 cortante Versátil (1d10) Derribar 2 kg 10 po Lanza de cab"
+        },
+        {
+          "pagina": 98,
+          "seccion": "Equipo > Armas > Propiedades de maestría",
+          "similitud": 0.6969766616821289,
+          "vista": "hacer la tirada de ataque. Este daño es del mismo tipo que inflija el arma y solo se puede incrementar si aumentas el modificador por característica. Armas Nombre Daño Propiedades Maestría Peso Precio"
+        },
+        {
+          "pagina": 254,
+          "seccion": "Objetos mágicos > Objetos mágicos de la A a la Z",
+          "similitud": 0.6756976448207395,
+          "vista": "ca y saques un 20 en la tirada de ataque con el d20, el objetivo sufrirá 15 de daño necrótico adicional si no es un autómata o un muerto viviente. Además, tú obtendrás una cantidad de puntos de golpe "
+        },
+        {
+          "pagina": 97,
+          "seccion": "Equipo > Armas",
+          "similitud": 0.6756941080093384,
+          "vista": "Armas. La tabla “Armas” de esta sección muestra las principales armas del juego. La tabla indica el precio y el peso de cada arma, así como los siguientes detalles: Categoría. Cada arma pertenece a un"
+        }
+      ]
+    }
+  ]
+}

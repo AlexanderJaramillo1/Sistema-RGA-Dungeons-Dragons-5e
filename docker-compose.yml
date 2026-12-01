@@ -1,0 +1,44 @@
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    container_name: rag_srd_db
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-rag}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-rag}
+      POSTGRES_DB: ${POSTGRES_DB:-ragdb}
+    ports:
+      - "${POSTGRES_PORT:-5432}:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      # Todo lo de db/init se ejecuta SOLO al crear el volumen, en orden alfabético:
+      #   01_schema.sql   -> extensión pgvector, tabla e índice HNSW
+      #   02_seed.sql.gz  -> (opcional) fragmentos ya vectorizados, para no gastar cuota de la API
+      - ./db/init:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-rag} -d ${POSTGRES_DB:-ragdb}"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  # Aplicación (opcional): completa la ingesta si falta algo y queda lista para preguntar.
+  app:
+    build: .
+    container_name: rag_srd_app
+    depends_on:
+      db:
+        condition: service_healthy
+    env_file: .env
+    environment:
+      POSTGRES_HOST: db        # dentro de la red de Docker la BD se llama "db"
+      POSTGRES_PORT: "5432"    # y siempre escucha en 5432 (el puerto de .env es el del host)
+    volumes:
+      - ./data:/app/data
+      - ./eval:/app/eval
+    command: >
+      sh -c "python -m src.ingest;
+             echo '=== Listo. Pregunta con: docker compose exec app python -m src.ask \"tu pregunta\" ===';
+             tail -f /dev/null"
+
+volumes:
+  pgdata:
